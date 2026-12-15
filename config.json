@@ -1,0 +1,6 @@
+{
+  "target": "RU",
+  "timeout_ms": 25000,
+  "max_results": 15,
+  "save_session": false
+}
