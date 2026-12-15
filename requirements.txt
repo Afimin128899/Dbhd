@@ -1,0 +1,4 @@
+playwright>=1.50,<2
+customtkinter==5.2.2
+Babel>=2.16,<3
+pywin32>=308; sys_platform == "win32"
